@@ -1,0 +1,8 @@
+name: Upload Portfolio
+
+on:
+  push:
+    branches:
+      - main
+jobs:
+  deploy:
